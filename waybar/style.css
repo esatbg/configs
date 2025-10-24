@@ -1,0 +1,54 @@
+/* Genel Waybar stili */
+#waybar {
+    background-color: rgba(30, 30, 46, 0.8); /* Arka plan rengi (hafif şeffaf) */
+    color: #cdd6f4; /* Varsayılan metin rengi */
+    font-family: monospace;
+    font-size: 14px;
+    border-radius: 10px; /* Köşe yuvarlatma */
+    margin: 5px;
+}
+
+/* Tüm modüller için ortak stil */
+#waybar .modules-container {
+    padding: 0 10px;
+}
+
+#waybar .module {
+    padding: 0 10px;
+}
+
+/* Çalışma Alanları (Workspaces) stili */
+#workspaces button {
+    padding: 0 5px;
+    color: #74c7ce;
+}
+
+#workspaces button.active {
+    color: #a6e3a1; /* Aktif workspace rengi */
+    background-color: rgba(166, 227, 161, 0.1);
+}
+
+/* Uygulama Başlatıcı stili */
+#custom-launcher {
+    color: #f5c2e7; 
+    font-size: 20px;
+}
+
+/* VPN Durumu - KRİTİK BÖLÜM */
+#custom-vpn_status {
+    padding-left: 15px;
+    padding-right: 15px;
+    font-weight: bold;
+}
+
+/* VPN Aktifse - YEŞİL */
+#custom-vpn_status.vpn-active {
+    background-color: #a6e3a1; /* Yeşil arkaplan */
+    color: #1e1e2e; /* Koyu metin */
+}
+
+/* VPN Pasifse - KIRMIZI */
+#custom-vpn_status.vpn-inactive {
+    background-color: #f38ba8; /* Kırmızı arkaplan */
+    color: #1e1e2e; /* Koyu metin */
+}
